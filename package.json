@@ -1,0 +1,16 @@
+{
+  "name": "rideclaw-cli",
+  "version": "1.0.0",
+  "description": "RideClaw Open API command line tool",
+  "scripts": {
+    "generate-docs": "node scripts/generate-docs.js"
+  },
+  "keywords": [
+    "rideclaw",
+    "cli",
+    "travel",
+    "api"
+  ],
+  "author": "",
+  "license": "MIT"
+}
