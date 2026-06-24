@@ -1,5 +1,7 @@
 # RideClaw CLI
 
+[中文文档](README.zh-CN.md)
+
 RideClaw CLI is the public command line tool for RideClaw Open API. It uses Bearer Token authentication, so API calls only need an `Authorization: Bearer ...` header.
 
 ## Features
