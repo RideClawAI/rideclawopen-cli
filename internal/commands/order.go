@@ -22,7 +22,7 @@ func orderGetCommand() *cobra.Command {
 		Short: "Get order details",
 		RunE: func(cmd *cobra.Command, args []string) error {
 			orderID, _ := cmd.Flags().GetString("id")
-			return getAPI(cmd.Context(), "/open/v1/order/get?id="+url.QueryEscape(orderID))
+			return getAPI(cmd.Context(), "/open/v1/order/"+url.PathEscape(orderID))
 		},
 	}
 	cmd.Flags().String("id", "", "order ID")
@@ -37,9 +37,8 @@ func orderCancelCommand() *cobra.Command {
 		RunE: func(cmd *cobra.Command, args []string) error {
 			orderID, _ := cmd.Flags().GetString("id")
 			reason, _ := cmd.Flags().GetString("reason")
-			return postAPI(cmd.Context(), "/open/v1/order/cancel", map[string]any{
-				"order_id": orderID,
-				"reason":   reason,
+			return postAPI(cmd.Context(), "/open/v1/order/"+url.PathEscape(orderID)+"/cancel", map[string]any{
+				"reason": reason,
 			})
 		},
 	}

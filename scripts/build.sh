@@ -4,7 +4,7 @@ set -euo pipefail
 VERSION=${1:-dev}
 OUTPUT_DIR="dist"
 
-echo "Building RideClaw CLI v${VERSION}..."
+echo "Building RideClaw CLI ${VERSION}..."
 mkdir -p "$OUTPUT_DIR"
 
 platforms=(

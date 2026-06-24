@@ -39,15 +39,31 @@ Use `-o table`, `-o json`, or `-o yaml` on API commands.
 **Example:**
 
 ```bash
-rideclaw flight search --from PEK --to SHA --date 2026-07-01
+rideclaw flight search --trip-mode domestic --trip-type oneway --from PEK --to SHA --date 2026-07-01
 ```
 
 **Flags:**
 
+- `--trip-mode`: Trip mode: domestic|international
+- `--trip-type`: Trip type: oneway|roundtrip
 - `--from`: Departure city or airport code
 - `--to`: Arrival city or airport code
+- `--from-airport`: Optional departure airport code
+- `--to-airport`: Optional arrival airport code
 - `--date`: Departure date, YYYY-MM-DD
+- `--return-date`: Return date for round trips, YYYY-MM-DD
 - `--cabin-class`: Cabin class, defaults to economy
+- `--airline`: Optional airline code
+- `--flight-no`: Optional flight number
+- `--depart-time-from`: Earliest departure time, HH:mm
+- `--depart-time-to`: Latest departure time, HH:mm
+- `--adult`: Adult passenger count
+- `--child`: Child passenger count
+- `--infant`: Infant passenger count
+- `--page`: Page number
+- `--page-size`: Page size
+- `--sort-by`: Sort by: price|time|duration
+- `--tag`: Round-trip return matching tag
 
 ### `rideclaw hotel search`
 
@@ -56,15 +72,37 @@ rideclaw flight search --from PEK --to SHA --date 2026-07-01
 **Example:**
 
 ```bash
-rideclaw hotel search --city Shanghai --checkin 2026-07-01 --checkout 2026-07-02
+rideclaw hotel search --city 深圳 --destination 东方科技大厦 --checkin 2026-06-24 --checkout 2026-06-25
 ```
 
 **Flags:**
 
-- `--city`: City name or city code
+- `--destination`: Destination text: city, district, business zone, or hotel name
 - `--checkin`: Check-in date, YYYY-MM-DD
 - `--checkout`: Check-out date, YYYY-MM-DD
-- `--keyword`: Optional hotel keyword
+- `--city`: Alias for --adcode; city name or city code
+- `--adcode`: Administrative district code or city name
+- `--longitude`: Longitude for distance sorting
+- `--latitude`: Latitude for distance sorting
+- `--room-count`: Room count
+- `--adult-count`: Adult guest count
+- `--scene`: Scene: couple|family|senior|business|inbound
+- `--sort-by`: Sort by: best|price|rating|star|distance
+- `--page`: Page number
+- `--page-size`: Page size
+- `--min-price`: Minimum price in CNY
+- `--max-price`: Maximum price in CNY
+- `--star-levels`: Star levels, for example 4,5
+- `--min-review-score`: Minimum review score
+- `--hotel-brand`: Hotel brand
+- `--max-distance-km`: Maximum distance in kilometers
+- `--has-wifi`: Filter hotels with WiFi
+- `--has-parking`: Filter hotels with parking
+- `--has-swimming-pool`: Filter hotels with swimming pool
+- `--has-gymnasium`: Filter hotels with gymnasium
+- `--has-restaurant`: Filter hotels with restaurant
+- `--has-child-facility`: Filter hotels with child facilities
+- `--keyword`: Deprecated alias for --destination
 
 ### `rideclaw bus search`
 
@@ -73,14 +111,26 @@ Search bus routes
 **Example:**
 
 ```bash
-rideclaw bus search --from HGH --to SHA --date 2026-07-01
+rideclaw bus search --start-city-code 440300 --end-city-code 440100 --date 2026-07-01
 ```
 
 **Flags:**
 
-- `--from`: Departure station or city code
-- `--to`: Arrival station or city code
+- `--start-city-code`: Departure city code
+- `--end-city-code`: Arrival city code
+- `--from`: Alias for --start-city-code
+- `--to`: Alias for --end-city-code
 - `--date`: Departure date, YYYY-MM-DD
+- `--start-addr`: Departure address
+- `--start-lng`: Departure longitude
+- `--start-lat`: Departure latitude
+- `--end-addr`: Arrival address
+- `--end-lng`: Arrival longitude
+- `--end-lat`: Arrival latitude
+- `--dist-type`: Distance filter: 1=0-3km, 2=3-10km
+- `--sort-by`: Sort by: dep_time|price|distance
+- `--page`: Page number
+- `--page-size`: Page size
 
 ### `rideclaw order get`
 

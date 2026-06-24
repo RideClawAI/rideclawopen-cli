@@ -44,14 +44,14 @@ rideclaw flight search --from PEK --to SHA --date 2026-07-01
 Search hotels:
 
 ```bash
-rideclaw hotel search --city Shanghai --checkin 2026-07-01 --checkout 2026-07-02
+rideclaw hotel search --city 深圳 --destination 东方科技大厦 --checkin 2026-06-24 --checkout 2026-06-25
 ```
 
 Return JSON or YAML:
 
 ```bash
 rideclaw flight search --from PEK --to SHA --date 2026-07-01 -o json
-rideclaw hotel search --city Shanghai --checkin 2026-07-01 --checkout 2026-07-02 -o yaml
+rideclaw hotel search --city 深圳 --destination 东方科技大厦 --checkin 2026-06-24 --checkout 2026-06-25 -o yaml
 ```
 
 ## Configuration
