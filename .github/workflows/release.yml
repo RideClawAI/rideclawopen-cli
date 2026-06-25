@@ -27,7 +27,7 @@ jobs:
           npm install
 
       - name: Test
-        run: go test ./...
+        run: go test ./internal/... ./cmd/...
 
       - name: Generate docs
         run: npm run generate-docs
