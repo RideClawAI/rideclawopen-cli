@@ -158,7 +158,7 @@ async function main() {
   md += '## Install\n\n';
   md += '### Linux / macOS\n\n';
   md += '```bash\n';
-  md += 'curl -L https://github.com/rideclaw/rideclaw-cli/releases/latest/download/rideclaw-$(uname -s | tr "[:upper:]" "[:lower:]")-amd64 -o rideclaw\n';
+  md += 'curl -L https://github.com/RideClawAI/rideclawopen-cli/releases/latest/download/rideclaw-$(uname -s | tr "[:upper:]" "[:lower:]")-amd64 -o rideclaw\n';
   md += 'chmod +x rideclaw\n';
   md += 'sudo mv rideclaw /usr/local/bin/\n';
   md += '```\n\n';

@@ -7,7 +7,7 @@
 ### Linux / macOS
 
 ```bash
-curl -L https://github.com/rideclaw/rideclaw-cli/releases/latest/download/rideclaw-$(uname -s | tr "[:upper:]" "[:lower:]")-amd64 -o rideclaw
+curl -L https://github.com/RideClawAI/rideclawopen-cli/releases/latest/download/rideclaw-$(uname -s | tr "[:upper:]" "[:lower:]")-amd64 -o rideclaw
 chmod +x rideclaw
 sudo mv rideclaw /usr/local/bin/
 ```
