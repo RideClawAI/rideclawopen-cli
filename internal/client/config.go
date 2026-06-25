@@ -62,7 +62,7 @@ func SaveConfig(cfg *Config) error {
 		return fmt.Errorf("token is required")
 	}
 	if cfg.Profile == "" {
-		cfg.Profile = "sandbox"
+		cfg.Profile = "profile"
 	}
 
 	home, err := os.UserHomeDir()
